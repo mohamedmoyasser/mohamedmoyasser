@@ -18,6 +18,7 @@ IT consultant and Senior IT Manager in Alexandria, Egypt: infrastructure and ope
 **Results**
 
 - **Eight internet failures in two years, zero user-facing downtime** — four merged links (leased line, microwave, wireless and DSL) with automatic failover, one of them carrying the office for 15 straight days
+- Server-level failover engaged four times in two years — two hardware failures and two power events, with UPS keeping the interruption to minutes
 - IT operational cost down **25%** through virtualization and server consolidation
 - Managed IT capital and operational budgets of up to **$350K**, across branches, for 200+ users
 
