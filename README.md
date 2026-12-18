@@ -1,6 +1,6 @@
 ### Hi, I'm Mohamed Yasser
 
-Senior IT Manager in Alexandria, Egypt: infrastructure, operations, and IT consulting for my own company's clients. 13+ years keeping the infrastructure that businesses actually depend on running: Windows Server and Active Directory, Microsoft 365 and Exchange, networks and firewalls, virtualization, backup and disaster recovery. I also run my own IT company, so my week is split between client infrastructure and the budget, the team and the plan behind it.
+IT consultant and Senior IT Manager in Alexandria, Egypt: infrastructure and operations, for my own company's clients as well as the businesses I run IT for. 13+ years keeping the infrastructure that businesses actually depend on running: Windows Server and Active Directory, Microsoft 365 and Exchange, networks and firewalls, virtualization, backup and disaster recovery. I also run my own IT company, so my week is split between client infrastructure and the budget, the team and the plan behind it.
 
 **What I do**
 
