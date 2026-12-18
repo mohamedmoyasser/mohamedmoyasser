@@ -9,7 +9,7 @@ IT consultant and Senior IT Manager in Alexandria, Egypt: infrastructure and ope
 - Backup and disaster recovery: Veeam, RTO/RPO design, restores that are actually tested
 - Monitoring and automation: PowerShell, SolarWinds, PRTG, scheduled reports
 - IT budgeting, vendor management and leading small IT teams
-- Network redundancy and multi-WAN failover: merged leased line, microwave, wireless and DSL links
+- Network redundancy and multi-WAN failover: merged leased line, microwave, wireless and DSL links, capacity raised to 300 Mbps of backup bandwidth
 
 **Stack**
 
@@ -17,7 +17,7 @@ IT consultant and Senior IT Manager in Alexandria, Egypt: infrastructure and ope
 
 **Results**
 
-- **No unplanned downtime in two years** — redundant virtualization clusters, plus four internet links (leased line, microwave, wireless and DSL) merged with automatic failover
+- **Eight internet failures in two years, zero user-facing downtime** — four merged links (leased line, microwave, wireless and DSL) with automatic failover, one of them carrying the office for 15 straight days
 - IT operational cost down **25%** through virtualization and server consolidation
 - Managed IT capital and operational budgets of up to **$350K**, across branches, for 200+ users
 
